@@ -1,0 +1,12 @@
+dist/
+node_modules/
+*.sqlite*
+.playwright/
+__pycache__/
+.venv/
+.env*
+.wrangler/
+*.zip
+*.log
+.DS_Store
+docs/smoke.mp4
